@@ -1,0 +1,35 @@
+# Tasks
+
+- [x] Initialize Next.js Project
+  - [x] Run `create-next-app`
+  - [x] Add dependencies (`lucide-react` upgraded to `0.454.0` for social and corporate icons)
+- [x] Implement Lead Capture Backend API
+  - [x] Create API Route `/api/enquiry`
+  - [x] Define in-memory storage structure and database helpers
+- [x] Build Core Components
+  - [x] Navbar (responsive sticky navigation with viewport scroll section checking)
+  - [x] Hero Section with CTAs and code mockup grid
+  - [x] Stats Section
+  - [x] Partners Logo Section with SVG styled branding
+  - [x] Edge (Key advantages with card overlays)
+  - [x] Domain Expertise Section (Tabs/Interactive Grid)
+  - [x] Who Should Join (Segmented target groups)
+  - [x] CAT Framework Visuals
+  - [x] How It Works (3-Step progression model)
+  - [x] FAQ Section (Tabbed category Accordions)
+  - [x] Testimonials Section (Autoplay carousel)
+  - [x] Footer
+- [x] Build Lead Capture Modal Form
+  - [x] Build popup modal with form fields
+  - [x] Add validation (errors, styled borders)
+  - [x] Add loading & success screens
+- [x] Build Admin Submissions Dashboard Page
+  - [x] Build `/admin` dashboard
+  - [x] Fetch and display submissions table
+  - [x] Add search & filter options and CSV exporter
+- [x] Styling & Fine-tuning
+  - [x] Setup cohesive blue/white/gray color scheme in `globals.css`
+  - [x] Add smooth transitions, animations, and focus rings
+- [x] Verification & Building
+  - [x] Check console warnings, compile and run production builds (All succeeded with zero errors!)
+  - [x] Manual check of responsive layouts
